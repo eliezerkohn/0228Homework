@@ -1,0 +1,44 @@
+﻿
+<body class="bg-light">
+    <div class="container py-5" id="add">
+        <div class="row">
+            <div class="col-md-8 offset-md-2">
+                <div class="card shadow-lg border-0">
+                    <div class="card-header bg-primary text-white text-center py-3">
+                        <h3 class="mb-0">Person Information</h3>
+                        <p class="mb-0 small">Add one or more people to the list</p>
+                    </div>
+
+                    <div class="card-body p-4">
+                        <button class="btn btn-success mb-4 w-100" id="add-rows">
+                            + Add Person
+                        </button>
+
+                        <form method="post" action="/home/add" id="person-form">
+                            <div id="rows-container">
+                                        <div class="row g-3">
+                                            <div class="col-md-4">
+                                                <input class="form-control" type="text" name="people[0].firstname" placeholder="Enter first name" />
+                                            </div>
+                                            <div class="col-md-4">   
+                                                <input class="form-control" type="text" name="people[0].lastname" placeholder="Enter last name">
+                                            </div>
+                                            <div class="col-md-4">
+                                                <input class="form-control" type="number" name="people[0].age" placeholder="Enter age">
+                                            </div>
+                                </div>
+                            </div>
+
+                            <div class=" mt-4">
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    Submit All
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
